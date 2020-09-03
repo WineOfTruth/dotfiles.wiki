@@ -1,4 +1,4 @@
-# Programs/Dependencies
+# Programs & Dependencies
 
 #### Required programs to recreate the setup
 
