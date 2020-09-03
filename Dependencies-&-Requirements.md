@@ -1,6 +1,13 @@
 # Programs & Dependencies
 
-#### Required programs to recreate the setup
+### Operating System
+
+This setup could be reproduced on any GNU/Linux distribution using Systemd.
+It could however not be could not be fully reproduced on macOs or Bsd systems. 
+
+### Programs 
+
+##### Program dependencies
 
 Windowing System : X11<br/>
 Window Manager : [Bspwm ](https://github.com/baskerville/bspwm)<br/>
@@ -21,9 +28,7 @@ Audio visualizer : [Glava](https://github.com/jarcode-foss/glava) <br/>
 Process Manager : Htop <br/>
 System information tool: [neofetch](https://github.com/dylanaraps/neofetch)
 
-# Fonts
-
-#### Font dependencies
+### Font dependencies
 
 Some fonts will need to be installed to achieve the same results as in the screenshots.
 
