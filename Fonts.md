@@ -2,7 +2,7 @@
 
 ### Font dependencies
 
-Some fonts will need to be installed to achieve the same results as in wallpapers.
+Some fonts will need to be installed to achieve the same results as in the screenshots.
 
 * The default font used globally in GTK and qt5 applications as well as in the polybar bar is the `Free Sans Regular` font. This font could be found in the `gnu-free-fonts` package available in most distribution official repositories. 
 
