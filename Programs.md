@@ -1,5 +1,3 @@
-Welcome to my dotfiles wiki!
-
 # Programs/Dependencies
 
 #### Required programs to recreate the setup
