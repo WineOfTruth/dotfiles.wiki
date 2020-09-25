@@ -1,5 +1,3 @@
-# Programs & Dependencies
-
 ## Operating System
 
 This setup could be reproduced on any GNU/Linux distribution using Systemd.
