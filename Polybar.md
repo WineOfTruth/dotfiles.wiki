@@ -1,6 +1,4 @@
-# Polybar 
-
-The top bar was configured in a minimal way to only contain essentials and be distraction free. 
+The top and bottom bars were configured in a minimal way to only contain essentials and be distraction free. 
 
 
 <p align="center">
