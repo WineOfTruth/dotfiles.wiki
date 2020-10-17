@@ -11,5 +11,6 @@ create a bare git repository. Git bare repositories, contain no working or check
 `git init --bare $HOME/dotfiles`
 
 Set an alias for managing the bare repository we just created. You can name your alias _dot_ or _config_. Let's call it _dot_.
+
 `echo "alias dot='/usr/bin/git --git-dir=$HOME/dotfiles/ --work-tree=$HOME'" >> $HOME/.bashrc`
 
