@@ -21,7 +21,7 @@ So here's what I now do to manage my dotfiles after going through all those step
 
 Here you have it! You can now use the new git dotfiles repo like any other git repo.
 
-`dot add /path/to/file`
-`dot commit -m "A short message"`
-`dot push`
-`etc.`
+```dot add /path/to/file
+dot commit -m "A short message"
+dot push
+etc.```
