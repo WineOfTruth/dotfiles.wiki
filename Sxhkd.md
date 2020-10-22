@@ -1,14 +1,12 @@
-
-general:
-| Key Binding  | Associated Action |
+| Key Binding  | Associated General Action |
 | ------------- | ------------- |
 | super + return  | open terminal (kitty) |
 | super + space  | run rofi as program launcher |
 | super + alt + space | run rofi as window switcher | 
 | super + escape | reload sxhkd configuration files |
 
-bspwm:
-| Key Binding  | Associated Action |
+
+| Key Binding  | Associated BSPWM Action |
 | ------------- | ------------- |
 | super + alt + q | logout of Xorg (return to TTY) |
 | super + alt + r | restart bspwm |
@@ -18,8 +16,7 @@ bspwm:
 | super + y | send the newest selected node to the newest preselected node|
 | super + g | swap the focused node with the biggest window |
 
-States & Flags:
-| Key Bindings  | Associated Action |
+| Key Bindings  | Associated States & Flags Action |
 | ------------- | ------------- |
 | super + t | set window state to "tiled"|
 | super + shift + t | set window state to "pseudo tiled" |
@@ -29,9 +26,8 @@ States & Flags:
 | super + ctrl + x | set node flag to "locked" |
 | super + ctrl + y | set node flag to "sticky" |
 | super + ctrl + z | set node flag to "private" |
-
-Focusing, Swapping and Resizing: 
-| Key Binding  | Associated Action |
+ 
+| Key Binding  | Associated Focusing, Swapping and Resizing Action |
 | ------------- | ------------- |
 | super + (h l, j, k) | focus the node in the (west, east, south, north) direction (Vim directions) |
 | super + p | select multiple nodes in a workspace | 
@@ -53,15 +49,13 @@ Focusing, Swapping and Resizing:
 | super + alt + (h, j, k, l) | expand a window by moving its side outward (Vim keys) | 
 | super + alt + shift + (h, j, k, l) | contract a window by moving its side inward (Vim keys)|
 
-Preselect: 
-| Key Binding  | Associated Action |
+| Key Binding  | Associated Preselection Action |
 | ------------- | ------------- |
 | super + ctl + (h,j,k,l) | preselect the direction (Vim directions) | 
 | super + ctl + (1,2,..,9) | preselect the ratio | 
 | super + ctl + (shift) + space | cancel preselection for focused node (desktop) | 
 
-gaps : 
-| Key Binding  | Associated Action |
+| Key Binding  | Associated Gap Action |
 | ------------- | ------------- |
 | super + shift + y | remove all gaps |
 | super + shift + u | set gaps t 5 pixels | 
@@ -70,20 +64,18 @@ gaps :
 | super + minus | make the gaps smaller by 2 pixels | 
 | super + equal | make the gaps larger by 2 pixels | 
 
-
-Power: 
-| Key Binding  | Associated Action |
+| Key Binding  | Associated Power Action |
 | ------------- | ------------- |
 | super + alt + 1 | lock the screen (dimblur mode) | 
 | super + alt + 2 | lock and suspend (dimblur mode) | 
 | super + alt + 3 | reboot | 
 | super + alt + 4 | poweroff | 
 
-Applications: 
-| Key Binding  | Associated Action |
+ 
+| Key Binding  | Associated Applications Action |
 | ------------- | ------------- |
 | super + alt + s | take a screenshot using gnome-screenshot | 
 | super + alt + f | launch Firefox | 
 | super + alt + m | launch Ario | 
 | super + alt + t | launch thunar | 
-| distract mode | super + alt + z | 
+| distract mode (open a bunch of random windows) | super + alt + z | 
