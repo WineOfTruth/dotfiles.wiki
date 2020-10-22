@@ -33,10 +33,7 @@ States & Flags:
 Focusing, Swapping and Resizing: 
 | Key Binding  | Associated Action |
 | ------------- | ------------- |
-| super + h | focus the node in the west direction |
-| super + l | focus the node in the east direction |
-| super + j | focus the node in the south direction |
-| super + k | focus the node in the north direction |
+| super + (h l, j, k) | focus the node in the (west, east, south, north) direction (Vim directions) |
 | super + p | select multiple nodes in a workspace | 
 | super + b | select the brother node in a workspace | 
 | super + comma | focus the first selected node when multiple are selected | 
