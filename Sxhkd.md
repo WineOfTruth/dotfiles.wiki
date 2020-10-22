@@ -37,14 +37,31 @@ Focusing, Swapping and Resizing:
 | super + l | focus the node in the east direction |
 | super + j | focus the node in the south direction |
 | super + k | focus the node in the north direction |
+| super + p | select multiple nodes in a workspace | 
+| super + b | select the brother node in a workspace | 
+| super + comma | focus the first selected node when multiple are selected | 
+| super + period | focus the last selected node when multiple are selected | 
+| super + (shift) +  c | cycle through next/(previous) windows in a workspace | 
+| super + grave | focus the last node | 
+| super + tab | focus the last workspace | 
+| super + { |  focus the previous workspace | 
+| super + } | focus the next workspace | 
+| super + o | focus the older node in the focus history | 
+| super + i | focus the newer node in the focus history | 
 | super + r | rotate all windows clockwise by 90 degrees | 
+| super + shift + (1,2,..,0) | focus or send window to the given workspace | 
 | super + shift + r | rotate all windows counterclockwise by 90 degrees | 
 | super + alt + shift + r | flip desktop (What is on the right/top moves to the left/bottom) | 
 | super + (left, down, up, right) | move a floating window | 
 | super + alt + (h, j, k, l) | expand a window by moving its side outward (Vim keys) | 
 | super + alt + shift + (h, j, k, l) | contract a window by moving its side inward (Vim keys)|
 
-
+Preselect: 
+| Key Binding  | Associated Action |
+| ------------- | ------------- |
+| super + ctl + (h,j,k,l) | preselect the direction (Vim directions) | 
+| super + ctl + (1,2,..,9) | preselect the ratio | 
+| super + ctl + (shift) + space | cancel preselection for focused node (desktop) | 
 
 gaps : 
 | Key Binding  | Associated Action |
