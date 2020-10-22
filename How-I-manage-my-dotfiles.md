@@ -27,4 +27,4 @@ dot push
 
 ***
 
-Many people also use [GNU Stow](https://www.gnu.org/software/stow/) which is also a good option. 
+Many people use [GNU Stow](https://www.gnu.org/software/stow/) which is also a good option. 
