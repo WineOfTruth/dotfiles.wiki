@@ -16,7 +16,6 @@ So here's what I now do to manage my dotfiles after going through all those step
 3. There will be a lot of files in our `$HOME` directory that won't be dotfiles. So let's also ignore all those untracked files. 
 > `dot config --local status.showUntrackedFiles no`
 
-***
 
 Here you have it! You can now use the new git dotfiles repo like any other git repo.
 
