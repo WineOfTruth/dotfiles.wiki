@@ -14,7 +14,7 @@ An initial minimal installation of the operating system is recommended. This mea
 | Hotkey daemon | [Sxhkd](https://wiki.archlinux.org/index.php/Sxhkd)|
 |RandR | [xorg-xrandr](https://www.archlinux.org/packages/?name=xorg-xrandr)|
 |Compositor | [Picom](https://github.com/yshui/picom)|
-|Top Bar | [Polybar](https://github.com/polybar/polybar)|
+| Bars | [Polybar](https://github.com/polybar/polybar)|
 |Terminal Emulator | [Kitty ](https://github.com/kovidgoyal/kitty)|
 | Shell | Zsh|
 | Music Player Server | [MPD](https://wiki.archlinux.org/index.php/Music_Player_Daemon)|
