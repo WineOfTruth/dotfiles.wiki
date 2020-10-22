@@ -3,14 +3,13 @@ There are many way people manage their dotfiles. A naive approach would be to cr
 
 ***
 
-
 So here's what I now do to manage my dotfiles after going through all those steps: 
 
 1. create a bare git repository. Git bare repositories, contain no working or checked out copy of your source files and the revision history of your repo in the root folder of your repository instead of in a `.git` subfolder. 
 
 >`git init --bare $HOME/dotfiles`
 
-2. Set an alias for managing the bare repository we just created. You can name your alias _dot_ or _config_. Let's call it _dot_.
+2. Set an alias for managing the bare repository we just created. You can name your alias _dot_ or _config_. Let's call it _dot_. (change `.bashrc` to `.zshrc` if you use zsh.
 
 >`echo "alias dot='/usr/bin/git --git-dir=$HOME/dotfiles/ --work-tree=$HOME'" >> $HOME/.bashrc`
 
@@ -26,3 +25,7 @@ dot add /path/to/file
 dot commit -m "A short message"
 dot push
 ```
+
+***
+
+Many people also use [GNU Stow](https://www.gnu.org/software/stow/) which is also a good option. 
